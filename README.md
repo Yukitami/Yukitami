@@ -19,7 +19,7 @@ Building Simulations, experimenting with predictive coding and semiotic systems
 <img align="right" src="https://github.com/Yukitami/Yukitami/blob/main/media/zorak-space-ghost.gif" width="210">
 
 ```javascript
-const thai = {
+const yuki = {
   pronouns: "He" | "him",
   code: [C, C++, ASM, Python, Julia],
   tools: [Node, Docker, Nix],
