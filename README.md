@@ -20,7 +20,6 @@ Building Simulations, experimenting with predictive coding and semiotic systems
 
 ```javascript
 const yuki = {
-  pronouns: "He" | "him",
   code: [C, C++, ASM, Python, Julia],
   tools: [Node, Docker, Nix],
   interests: ["Genetic Programing", "SOM's", "Semiotic", "Autopoiesis"]
